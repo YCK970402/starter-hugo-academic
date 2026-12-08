@@ -106,7 +106,9 @@ sections:
     content:
       title: Publications
       text: |-
-        Ko, Y. C., Federmeier, K. D., & Lee, C. L. (under review). *Investigating the dynamics of ambiguity processing in multi-referent scenarios*. Preregistration.
+        **Ko, Y.-C.**, Federmeier, K. D., & Lee, C.-L. (2027). Investigating the dynamics of ambiguity processing in multi-referent scenarios. *Brain and Language, 284*, 105877.
+
+        [Article](https://doi.org/10.1016/j.bandl.2026.105877) | [Preregistration](https://osf.io/zqdne)w
 
         [See all publications](/publication/)
     design:
